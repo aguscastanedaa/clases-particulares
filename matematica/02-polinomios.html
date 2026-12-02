@@ -126,9 +126,7 @@
         <div class="box card-definition">
           <h4 style="color: #38bdf8;">Forma General de un Polinomio en una Variable</h4>
           <div style="text-align: center; margin: 10px 0;">
-            <span style="font-size: 1.3rem; font-weight: 700; color: #ffffff; background: rgba(56, 189, 248, 0.15); padding: 6px 18px; border-radius: 10px; border: 1px solid rgba(56, 189, 248, 0.3);">
-              $$P(x) = a_n x^n + a_{n-1} x^{n-1} + \dots + a_1 x + a_0$$
-            </span>
+            <div class="bigf">$$P(x) = a_n x^n + a_{n-1} x^{n-1} + \dots + a_1 x + a_0$$</div>
           </div>
           <p style="font-size: 0.88rem; margin-top: 6px;">
             donde $n \in \mathbb{N}_0$ (los exponentes son enteros no negativos) y los $a_i \in \mathbb{R}$ son los <b>coeficientes</b>.
@@ -244,7 +242,7 @@
             Se aplica cuando <b>todos los términos</b> del polinomio comparten un divisor común numérico (máximo común divisor de los coeficientes) y/o factores literales (variables comunes elevadas al <b>menor exponente</b> con el que aparecen).
           </p>
           <div style="text-align: center; margin: 10px 0;">
-            <span class="math-key" style="font-size: 1.25rem;">$$k \cdot A + k \cdot B - k \cdot C = k(A + B - C)$$</span>
+            <div class="bigf">$$k \cdot A + k \cdot B - k \cdot C = k(A + B - C)$$</div>
           </div>
         </div>
 
@@ -319,9 +317,7 @@
             </p>
             <p style="font-size: 0.85rem;">Sustituyendo obtenemos la factorización total:</p>
             <div style="text-align: center; margin: 8px 0;">
-              <span class="math-key" style="font-size: 1.15rem;">
-                $$P(x) = (x + 2)(x + 2)(x - 2) = (x + 2)^2(x - 2)$$
-              </span>
+              <div class="bigf">$$P(x) = (x + 2)(x + 2)(x - 2) = (x + 2)^2(x - 2)$$</div>
             </div>
             <p class="subtext">Raíces: $x = -2$ (raíz doble) y $x = 2$ (raíz simple).</p>
           </div>
@@ -338,9 +334,7 @@
             Binomio compuesto por <b>dos términos con signos opuestos</b>, ambos cuadrados perfectos:
           </p>
           <div style="text-align: center; margin: 8px 0;">
-            <span style="font-size: 1.35rem; color: #ffffff; background: rgba(56, 189, 248, 0.15); padding: 6px 18px; border-radius: 8px; border: 1px solid rgba(56, 189, 248, 0.3);">
-              $$a^2 - b^2 = (a - b)(a + b)$$
-            </span>
+            <div class="bigf">$$a^2 - b^2 = (a - b)(a + b)$$</div>
           </div>
           <p style="font-size: 0.85rem; margin-top: 6px;">Se identifican las bases $a = \sqrt{a^2}$ y $b = \sqrt{b^2}$, escribiendo su producto de suma por resta.</p>
         </div>
@@ -382,7 +376,7 @@
             Es el resultado de desarrollar el cuadrado de un binomio. Para que un trinomio sea un TCP, debe poseer <b>dos términos que sean cuadrados perfectos</b> y un tercer término que coincida exactamente con el <b>doble producto de sus bases</b>:
           </p>
           <div style="text-align: center; margin: 8px 0;">
-            <span class="math-key" style="font-size: 1.25rem;">$$a^2 \pm 2ab + b^2 = (a \pm b)^2$$</span>
+            <div class="bigf">$$a^2 \pm 2ab + b^2 = (a \pm b)^2$$</div>
           </div>
         </div>
 
@@ -435,7 +429,7 @@
           <div class="box box-cyan">
             <h4 style="color: #38bdf8;">1. Diferencia de Cubos</h4>
             <div style="text-align: center; margin: 8px 0;">
-              <span class="math-key" style="font-size: 1.1rem;">$$a^3 - b^3 = (a - b)(a^2 + ab + b^2)$$</span>
+              <div class="bigf">$$a^3 - b^3 = (a - b)(a^2 + ab + b^2)$$</div>
             </div>
             <p style="font-size: 0.85rem; margin-top: 6px;"><b>Ejemplo:</b> Factorizar $x^3 - 8$ (bases $x$ y $2$):</p>
             <div style="font-size: 0.85rem; background: rgba(0,0,0,0.25); padding: 8px 12px; border-radius: 8px;">
@@ -448,7 +442,7 @@
           <div class="box box-purple">
             <h4 style="color: #c084fc;">2. Suma de Cubos</h4>
             <div style="text-align: center; margin: 8px 0;">
-              <span class="math-key" style="font-size: 1.1rem;">$$a^3 + b^3 = (a + b)(a^2 - ab + b^2)$$</span>
+              <div class="bigf">$$a^3 + b^3 = (a + b)(a^2 - ab + b^2)$$</div>
             </div>
             <p style="font-size: 0.85rem; margin-top: 6px;"><b>Ejemplo:</b> Factorizar $x^3 + 27$ (bases $x$ y $3$):</p>
             <div style="font-size: 0.85rem; background: rgba(0,0,0,0.25); padding: 8px 12px; border-radius: 8px;">
@@ -461,191 +455,389 @@
       </section>
 
       <!-- ==========================================
-           SLIDE 12: DIVISIÓN DE POLINOMIOS Y ALGORITMO
+           DIVISIÓN DE POLINOMIOS (3 diapositivas)
            ========================================== -->
       <section>
-        <h2><span class="section-num">11</span> División Entera de Polinomios</h2>
-        <div class="box card-definition">
-          <p>
-            Dados dos polinomios $P(x)$ (dividendo) y $D(x)$ (divisor con $D(x) \neq 0$), existen únicos polinomios $Q(x)$ (cociente) y $R(x)$ (resto) tales que:
-          </p>
-          <div style="text-align: center; margin: 8px 0;">
-            <span style="font-size: 1.35rem; color: #ffffff; background: rgba(56, 189, 248, 0.15); padding: 6px 18px; border-radius: 8px; border: 1px solid rgba(56, 189, 248, 0.3);">
-              $$P(x) = D(x) \cdot Q(x) + R(x)$$
-            </span>
-          </div>
-          <p style="font-size: 0.85rem; margin-top: 6px;">
-            con la condición fundamental sobre el resto: <b>$\mathrm{gr}(R) < \mathrm{gr}(D)$ o bien $R(x) = 0$</b>.
-          </p>
+        <h2><span class="section-num">11</span> División de Polinomios: la idea</h2>
+        <div class="analogia">
+          <b class="tag">💡 Pensalo así:</b> dividir polinomios es <b>igual que dividir números</b>. Si dividís $17 \div 5$ te da <b>cociente 3</b> y <b>resto 2</b>, y se comprueba así: $17 = 5 \cdot 3 + 2$.
         </div>
 
-        <div class="grid-2" style="margin-top: 14px;">
-          <div class="box box-emerald">
-            <h4 style="color: #34d399;">Divisibilidad Exacta ($R = 0$)</h4>
-            <p style="font-size: 0.88rem;">
-              Si el resto es nulo ($R = 0$), decimos que $P(x)$ es <b>divisible</b> por $D(x)$ y se cumple:
-            </p>
-            <p style="text-align: center; font-size: 1rem; color: #34d399;">
-              $P(x) = D(x) \cdot Q(x)$
-            </p>
-            <p class="subtext">
-              ¡Dividir exactamente un polinomio es una forma directa de <b>factorizarlo</b> en el producto de dos polinomios de menor grado!
-            </p>
+        <div class="grid-2" style="margin-top: 10px;">
+          <div class="box card-definition">
+            <h4>Con números</h4>
+            <div class="bigf">$$17 = 5 \cdot 3 + 2$$</div>
+            <p class="txt-sm">dividendo = divisor · cociente + resto</p>
           </div>
+          <div class="box card-definition">
+            <h4>Con polinomios</h4>
+            <div class="bigf">$$P(x) = D(x) \cdot Q(x) + R(x)$$</div>
+            <p class="txt-sm">Es exactamente lo mismo, pero con letras.</p>
+          </div>
+        </div>
 
+        <table class="math-table sm">
+          <thead><tr><th>Letra</th><th>Se llama</th><th>Qué es</th></tr></thead>
+          <tbody>
+            <tr><td>$P(x)$</td><td><b>Dividendo</b></td><td>El polinomio que queremos dividir.</td></tr>
+            <tr><td>$D(x)$</td><td><b>Divisor</b></td><td>El polinomio por el que dividimos.</td></tr>
+            <tr><td>$Q(x)$</td><td><b>Cociente</b></td><td>El resultado de la división.</td></tr>
+            <tr><td>$R(x)$</td><td><b>Resto</b></td><td>Lo que "sobra". Su grado tiene que ser <b>menor</b> que el del divisor.</td></tr>
+          </tbody>
+        </table>
+
+        <div class="why">✅ Si el resto es $0$ decimos que la división es <b>exacta</b>: $P(x) = D(x) \cdot Q(x)$. ¡Eso es <b>factorear</b>! Por eso nos sirve tanto.</div>
+      </section>
+
+      <section>
+        <h2><span class="section-num">12</span> División de Polinomios: paso a paso</h2>
+        <div class="box box-cyan">
+          <p class="txt"><b>Ejemplo:</b> dividir $P(x) = 2x^3 + 5x^2 - 4x + 3$ por $D(x) = x + 3$.</p>
+          <p class="txt-sm">Antes: ordená de mayor a menor grado y completá con $0x^k$ si falta alguna potencia (acá no falta ninguna).</p>
+        </div>
+
+        <div style="margin: 6px 0;">
+          <p class="txt"><b>En cada ronda repetís 3 pasos:</b></p>
+          <div class="flow">
+            <div class="fstep"><b class="n">① Dividí</b><br>el primer término de lo que te queda por el primer término del divisor. Eso va al cociente.</div>
+            <div class="farrow">→</div>
+            <div class="fstep"><b class="n">② Multiplicá</b><br>ese resultado por <b>todo</b> el divisor.</div>
+            <div class="farrow">→</div>
+            <div class="fstep"><b class="n">③ Restá</b><br>(cambiá el signo de todos los términos y sumá). Seguís con lo que queda.</div>
+          </div>
+        </div>
+
+        <table class="math-table sm ctr">
+          <thead><tr><th></th><th>① Dividí</th><th>② Multiplicá por el divisor</th><th>③ Restá lo que queda</th></tr></thead>
+          <tbody>
+            <tr><td><b>Ronda 1</b></td><td>$2x^3 \div x = \mathbf{2x^2}$</td><td>$2x^2(x+3) = 2x^3 + 6x^2$</td><td>$(2x^3+5x^2-4x+3) - (2x^3+6x^2) = -x^2 - 4x + 3$</td></tr>
+            <tr><td><b>Ronda 2</b></td><td>$-x^2 \div x = \mathbf{-x}$</td><td>$-x(x+3) = -x^2 - 3x$</td><td>$(-x^2-4x+3) - (-x^2-3x) = -x + 3$</td></tr>
+            <tr><td><b>Ronda 3</b></td><td>$-x \div x = \mathbf{-1}$</td><td>$-1(x+3) = -x - 3$</td><td>$(-x+3) - (-x-3) = \mathbf{6}$</td></tr>
+          </tbody>
+        </table>
+
+        <div class="grid-2">
+          <div class="box box-emerald">
+            <p class="txt"><b>¿Cuándo paro?</b> Cuando lo que queda tiene grado <b>menor</b> que el divisor. Acá $6$ tiene grado $0 < 1$: paro.</p>
+            <div class="bigf">$$Q(x) = 2x^2 - x - 1 \qquad R = 6$$</div>
+          </div>
           <div class="box box-amber">
-            <h4 style="color: #fbbf24;">División por $(x - c)$</h4>
-            <p style="font-size: 0.88rem;">
-              Cuando el divisor es de grado 1 de la forma $D(x) = x - c$, el grado del resto debe ser estrictamente menor a 1: por lo tanto, <b>el resto $R$ es una constante numérica</b>.
-            </p>
-            <p class="subtext">
-              Para este caso particular existe un método abreviado extraordinariamente rápido: la <b>Regla de Ruffini</b>.
-            </p>
+            <p class="txt"><b>Comprobación (siempre posible):</b></p>
+            <p class="txt-sm">$(x+3)(2x^2 - x - 1) + 6 = 2x^3 + 5x^2 - 4x - 3 + 6 = 2x^3 + 5x^2 - 4x + 3$ ✔️</p>
           </div>
         </div>
       </section>
 
+      <section>
+        <h2><span class="section-num">13</span> Probá vos: División de polinomios</h2>
+        <div class="quick-check">
+          <span class="qc-tag">🧠 ¿Entendiste? · 2 minutos</span>
+          <p class="qc-q">Dividí $P(x) = x^2 + 5x + 6$ por $D(x) = x + 2$. ¿Cuánto da el cociente y cuánto el resto?</p>
+          <p class="txt-sm">Pista: en la ronda 1, $x^2 \div x = x$. Después multiplicá y restá, igual que en el ejemplo.</p>
+          <details class="math-solution">
+            <summary>🔍 Ver la solución</summary>
+            <div class="solution-body">
+              <p><b>Ronda 1:</b> $x^2 \div x = x$. Multiplico $x(x+2) = x^2 + 2x$. Resto: $(x^2+5x+6) - (x^2+2x) = 3x + 6$.</p>
+              <p><b>Ronda 2:</b> $3x \div x = 3$. Multiplico $3(x+2) = 3x + 6$. Resto: $(3x+6) - (3x+6) = 0$.</p>
+              <p><b>Resultado:</b> $Q(x) = x + 3$ y $R = 0$ (división exacta), o sea $x^2+5x+6 = (x+2)(x+3)$.</p>
+            </div>
+          </details>
+        </div>
+      </section>
+
       <!-- ==========================================
-           SLIDE 13: REGLA DE RUFFINI (DISPOSICIÓN TABULAR)
+           REGLA DE RUFFINI (4 diapositivas)
            ========================================== -->
       <section>
-        <h2><span class="section-num">12</span> Regla de Ruffini Paso a Paso</h2>
-        <div class="box box-cyan">
-          <p style="font-size: 0.9rem;">
-            Dividamos $P(x) = 2x^3 - 3x^2 + 4$ por $D(x) = x - 2$.<br>
-            <b>Paso indispensable:</b> Ordenar y completar $P(x) \implies \mathbf{2x^3 - 3x^2 + 0x + 4}$. Divisor: $c = \mathbf{2}$.
-          </p>
+        <h2><span class="section-num">14</span> Regla de Ruffini: ¿qué es y cuándo se usa?</h2>
+        <div class="analogia">
+          <b class="tag">💡 Pensalo así:</b> Ruffini es un <b>atajo</b> de la división de polinomios. Te ahorra escribir las letras: trabajás solo con los <b>números</b> (coeficientes) en una tablita.
         </div>
 
-        <div class="grid-2-1" style="margin-top: 10px;">
-          <!-- Tabla Ruffini Diseñada -->
-          <div class="box" style="text-align: center; background: rgba(15, 23, 42, 0.9);">
-            <table style="margin: 0 auto; border-collapse: collapse; font-size: 1.1rem; font-family: monospace;">
+        <div class="box box-rose">
+          <p class="txt"><b>⚠️ Solo funciona cuando el divisor es de la forma $(x - c)$</b>, o sea $x$ con un número sumado o restado. Ejemplos: $x - 2$, $x + 3$, $x - 5$. <b>No sirve</b> para $x^2 + 1$ ni para $2x - 1$.</p>
+        </div>
+
+        <h4 style="margin-top: 12px;">Antes de armar la tabla hay que preparar 2 cosas:</h4>
+        <div class="grid-2">
+          <div class="box box-cyan">
+            <h4>① Completar y ordenar el polinomio</h4>
+            <p class="txt-sm">Escribí todas las potencias de mayor a menor. Si falta alguna, ponele un $0$.</p>
+            <div class="mathbox c">$2x^3 - 3x^2 + 4 \;\longrightarrow\; 2x^3 - 3x^2 + \mathbf{0}x + 4$</div>
+            <p class="txt-sm">Coeficientes: <b>2 , −3 , 0 , 4</b></p>
+          </div>
+          <div class="box box-amber">
+            <h4>② Encontrar el número $c$</h4>
+            <p class="txt-sm">$c$ es el número que <b>anula</b> al divisor: igualá a cero y despejá.</p>
+            <table class="math-table sm ctr">
+              <thead><tr><th>Divisor</th><th>Igualo a 0</th><th>Valor de c</th></tr></thead>
+              <tbody>
+                <tr><td>$x - 2$</td><td>$x = 2$</td><td><b>$+2$</b></td></tr>
+                <tr><td>$x + 3$</td><td>$x = -3$</td><td><b>$-3$</b></td></tr>
+              </tbody>
+            </table>
+            <p class="txt-sm">👉 Regla rápida: <b>el signo cambia</b>.</p>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2><span class="section-num">15</span> Ruffini paso a paso</h2>
+        <div class="box box-cyan">
+          <p class="txt"><b>Ejemplo:</b> dividir $P(x) = 2x^3 - 3x^2 + 4$ por $(x - 2)$. &nbsp; Coeficientes: $2,\,-3,\,0,\,4$. &nbsp; Número: $c = 2$.</p>
+        </div>
+
+        <div class="grid-2-1" style="margin-top: 8px;">
+          <div class="box" style="background: rgba(15, 23, 42, 0.9);">
+            <table class="rf-table">
               <tr>
-                <td style="padding: 8px 16px; border-right: 2px solid #38bdf8;"></td>
-                <td style="padding: 8px 16px; color: #f8fafc;"><b>2</b></td>
-                <td style="padding: 8px 16px; color: #f8fafc;"><b>-3</b></td>
-                <td style="padding: 8px 16px; color: #fbbf24;"><b>0</b></td>
-                <td style="padding: 8px 16px; color: #f8fafc; border-left: 2px dashed rgba(255,255,255,0.2);"><b>4</b></td>
+                <td class="rf-c"></td>
+                <td>2</td><td>−3</td><td class="rf-zero">0</td><td class="rf-last">4</td>
               </tr>
-              <tr style="border-bottom: 2px solid #38bdf8;">
-                <td style="padding: 8px 16px; border-right: 2px solid #38bdf8; color: #38bdf8; font-weight: bold;">c = 2</td>
-                <td style="padding: 8px 16px; color: #64748b;">↓</td>
-                <td style="padding: 8px 16px; color: #34d399;">+4</td>
-                <td style="padding: 8px 16px; color: #34d399;">+2</td>
-                <td style="padding: 8px 16px; color: #34d399; border-left: 2px dashed rgba(255,255,255,0.2);">+4</td>
+              <tr class="rf-mid">
+                <td class="rf-c">2</td>
+                <td style="color:#64748b">↓</td><td class="rf-mul">4</td><td class="rf-mul">2</td><td class="rf-last rf-mul">4</td>
               </tr>
               <tr>
-                <td style="padding: 8px 16px; border-right: 2px solid #38bdf8;"></td>
-                <td style="padding: 8px 16px; color: #38bdf8; font-weight: bold;">2</td>
-                <td style="padding: 8px 16px; color: #38bdf8; font-weight: bold;">1</td>
-                <td style="padding: 8px 16px; color: #38bdf8; font-weight: bold;">2</td>
-                <td style="padding: 8px 16px; color: #f87171; font-weight: bold; border-left: 2px dashed rgba(255,255,255,0.2); background: rgba(248,113,113,0.15);">R = 8</td>
+                <td class="rf-c"></td>
+                <td class="rf-res">2</td><td class="rf-res">1</td><td class="rf-res">2</td><td class="rf-last rf-rem">8</td>
+              </tr>
+            </table>
+            <p class="txt-sm" style="text-align:center; margin-top:8px;"><span style="color:#34d399">verde = lo que multiplico</span> · <span style="color:#38bdf8">celeste = resultados</span> · <span style="color:#f87171">rojo = resto</span></p>
+          </div>
+
+          <div class="box box-indigo">
+            <h4>La receta (repetir hasta el final)</h4>
+            <div class="step-list compact">
+              <div class="step-item"><span class="step-num">1</span><div class="step-content"><b>Bajá</b> el primer coeficiente: $2$.</div></div>
+              <div class="step-item"><span class="step-num">2</span><div class="step-content"><b>Multiplicalo</b> por $c$: $2 \cdot 2 = 4$. Escribilo debajo del siguiente.</div></div>
+              <div class="step-item"><span class="step-num">3</span><div class="step-content"><b>Sumá</b> la columna: $-3 + 4 = 1$.</div></div>
+              <div class="step-item"><span class="step-num">4</span><div class="step-content">Repetí: $1 \cdot 2 = 2$ → $0 + 2 = 2$ → $2 \cdot 2 = 4$ → $4 + 4 = 8$.</div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="box box-emerald">
+          <p class="txt"><b>¿Cómo leo el resultado?</b> Los números celestes son el cociente, y <b>el último</b> es el resto. El cociente tiene <b>un grado menos</b> que $P$ (como $P$ era de grado 3, $Q$ es de grado 2):</p>
+          <div class="bigf">$$Q(x) = 2x^2 + x + 2 \qquad R = 8$$</div>
+        </div>
+      </section>
+
+      <section>
+        <h2><span class="section-num">16</span> Ruffini con $c$ negativo y ceros</h2>
+        <div class="box box-cyan">
+          <p class="txt"><b>Ejemplo:</b> dividir $P(x) = x^3 - 7x + 6$ por $(x + 3)$.</p>
+          <ul class="tl-sm">
+            <li>Falta el término en $x^2$ → lo completo: $x^3 + \mathbf{0}x^2 - 7x + 6$. Coeficientes: $1,\,0,\,-7,\,6$.</li>
+            <li>El divisor es $x + 3$ → $x = -3$ → <b>$c = -3$</b> (¡cambia el signo!).</li>
+          </ul>
+        </div>
+
+        <div class="grid-2-1" style="margin-top: 8px;">
+          <div class="box" style="background: rgba(15, 23, 42, 0.9);">
+            <table class="rf-table">
+              <tr>
+                <td class="rf-c"></td>
+                <td>1</td><td class="rf-zero">0</td><td>−7</td><td class="rf-last">6</td>
+              </tr>
+              <tr class="rf-mid">
+                <td class="rf-c">−3</td>
+                <td style="color:#64748b">↓</td><td class="rf-mul">−3</td><td class="rf-mul">9</td><td class="rf-last rf-mul">−6</td>
+              </tr>
+              <tr>
+                <td class="rf-c"></td>
+                <td class="rf-res">1</td><td class="rf-res">−3</td><td class="rf-res">2</td><td class="rf-last rf-rem">0</td>
               </tr>
             </table>
           </div>
 
           <div class="box box-indigo">
-            <h4 style="color: #818cf8;">Interpretación</h4>
-            <p style="font-size: 0.85rem;">
-              • Bajamos el primer coeficiente ($2$).<br>
-              • Multiplicamos por $c = 2$ ($2 \times 2 = 4$) y sumamos con $-3$ $\implies \mathbf{1}$.<br>
-              • Multiplicamos $1 \times 2 = 2$ y sumamos con $0$ $\implies \mathbf{2}$.<br>
-              • Multiplicamos $2 \times 2 = 4$ y sumamos con $4$ $\implies \mathbf{8}$.
-            </p>
-            <div style="font-size: 0.85rem; margin-top: 8px; color: #38bdf8;">
-              <b>Cociente (un grado menos):</b><br>
-              $Q(x) = 2x^2 + 1x + 2 = \mathbf{2x^2 + x + 2}$<br>
-              <b>Resto:</b> $\mathbf{R = 8}$.
-            </div>
+            <p class="txt-sm">• Bajo $1$.<br>
+            • $1 \cdot (-3) = -3$ → $0 + (-3) = -3$<br>
+            • $-3 \cdot (-3) = 9$ → $-7 + 9 = 2$<br>
+            • $2 \cdot (-3) = -6$ → $6 + (-6) = 0$</p>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="box box-emerald">
+            <div class="bigf">$$Q(x) = x^2 - 3x + 2 \qquad R = 0$$</div>
+            <p class="txt-sm">Resto $0$ → división exacta → $x^3 - 7x + 6 = (x+3)(x^2 - 3x + 2)$.</p>
+          </div>
+          <div class="box box-rose">
+            <p class="txt"><b>Los 2 errores más comunes:</b></p>
+            <ul class="tl-sm">
+              <li>❌ Olvidar el $0$ de la potencia que falta.</li>
+              <li>❌ Poner $c = 3$ en vez de $c = -3$ cuando el divisor es $x + 3$.</li>
+            </ul>
           </div>
         </div>
       </section>
 
+      <section>
+        <h2><span class="section-num">17</span> Probá vos: Regla de Ruffini</h2>
+        <div class="quick-check">
+          <span class="qc-tag">🧠 ¿Entendiste? · 2 minutos</span>
+          <p class="qc-q">Usá Ruffini para dividir $P(x) = x^3 - 2x^2 - 5x + 6$ por $(x - 3)$.</p>
+          <p class="txt-sm">Pista: coeficientes $1,\,-2,\,-5,\,6$ y $c = 3$. No falta ninguna potencia, no hace falta agregar ceros.</p>
+          <details class="math-solution">
+            <summary>🔍 Ver la solución</summary>
+            <div class="solution-body">
+              <table class="rf-table" style="margin-bottom: 10px;">
+                <tr><td class="rf-c"></td><td>1</td><td>−2</td><td>−5</td><td class="rf-last">6</td></tr>
+                <tr class="rf-mid"><td class="rf-c">3</td><td style="color:#64748b">↓</td><td class="rf-mul">3</td><td class="rf-mul">3</td><td class="rf-last rf-mul">−6</td></tr>
+                <tr><td class="rf-c"></td><td class="rf-res">1</td><td class="rf-res">1</td><td class="rf-res">−2</td><td class="rf-last rf-rem">0</td></tr>
+              </table>
+              <p>Bajo $1$ → $1 \cdot 3 = 3$ → $-2 + 3 = 1$ → $1 \cdot 3 = 3$ → $-5 + 3 = -2$ → $-2 \cdot 3 = -6$ → $6 - 6 = 0$.</p>
+              <p><b>Resultado:</b> $Q(x) = x^2 + x - 2$ y $R = 0$.</p>
+            </div>
+          </details>
+        </div>
+      </section>
+
       <!-- ==========================================
-           SLIDE 14: TEOREMA DEL RESTO
+           TEOREMA DEL RESTO (3 diapositivas)
            ========================================== -->
       <section>
-        <h2><span class="section-num">13</span> Teorema del Resto</h2>
-        <div class="box card-definition">
-          <h4 style="color: #38bdf8;">Enunciado del Teorema</h4>
-          <p>
-            El resto de la división de un polinomio $P(x)$ por un binomio de la forma $(x - a)$ es igual al <b>valor numérico del polinomio evaluado en $x = a$</b>:
-          </p>
-          <div style="text-align: center; margin: 10px 0;">
-            <span class="math-key" style="font-size: 1.4rem;">$$R = P(a)$$</span>
-          </div>
+        <h2><span class="section-num">18</span> Teorema del Resto: el atajo</h2>
+        <div class="analogia">
+          <b class="tag">💡 La pregunta:</b> ¿y si <b>solo</b> me interesa el resto y no el cociente? ¿Tengo que hacer toda la división? <b>¡No!</b> Hay un atajo.
         </div>
 
-        <div class="grid-2" style="margin-top: 14px;">
+        <div class="box card-definition">
+          <h4>Teorema del Resto</h4>
+          <p class="txt">Al dividir $P(x)$ por $(x - a)$, el resto es lo que da <b>reemplazar $x$ por $a$</b> en el polinomio:</p>
+          <div class="bigf">$$R = P(a)$$</div>
+        </div>
+
+        <div class="grid-2">
+          <div class="box box-emerald">
+            <h4>Ejemplo 1</h4>
+            <p class="txt-sm">¿Cuál es el resto de dividir $P(x) = x^3 - 4x^2 + 2x + 5$ por $(x - 3)$?</p>
+            <p class="txt-sm">Divisor $x - 3$ → $a = 3$. Reemplazo $x = 3$:</p>
+            <div class="mathbox c">$P(3) = 27 - 36 + 6 + 5 = \mathbf{2}$</div>
+            <p class="txt-sm">El resto es $2$. (Con Ruffini da lo mismo, pero acá no hizo falta la tabla.)</p>
+          </div>
+          <div class="box box-amber">
+            <h4>Ejemplo 2 (con signo cambiado)</h4>
+            <p class="txt-sm">¿Resto de dividir el mismo $P(x)$ por $(x + 2)$?</p>
+            <p class="txt-sm">Divisor $x + 2 = 0$ → $x = -2$ → $a = \mathbf{-2}$. Reemplazo:</p>
+            <div class="mathbox c">$P(-2) = -8 - 16 - 4 + 5 = \mathbf{-23}$</div>
+            <p class="txt-sm">⚠️ Igual que en Ruffini: <b>el signo cambia</b>.</p>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2><span class="section-num">19</span> ¿Por qué funciona? ¿Y para qué sirve?</h2>
+        <div class="grid-2">
           <div class="box box-cyan">
-            <h4 style="color: #38bdf8;">Demostración Algebraica (Muy Simple)</h4>
-            <p style="font-size: 0.85rem;">Por la definición de la división entera:</p>
-            <p style="text-align: center; font-size: 0.9rem;">$P(x) = (x - a) \cdot Q(x) + R$</p>
-            <p style="font-size: 0.85rem;">Si evaluamos la igualdad en $x = a$:</p>
-            <div style="text-align: center; font-size: 0.9rem; color: #38bdf8;">
-              $P(a) = (a - a) \cdot Q(a) + R$<br>
-              $P(a) = 0 \cdot Q(a) + R \implies \mathbf{P(a) = R}$ ∎
-            </div>
-            <p class="subtext">¡Permite conocer el resto sin necesidad de hacer toda la división!</p>
+            <h4>La explicación (muy corta)</h4>
+            <p class="txt-sm">Sabemos que dividendo = divisor · cociente + resto:</p>
+            <div class="mathbox c">$P(x) = (x - a) \cdot Q(x) + R$</div>
+            <p class="txt-sm">Si reemplazo $x = a$, el paréntesis $(a - a)$ vale $0$ y <b>desaparece todo el cociente</b>:</p>
+            <div class="mathbox c">$P(a) = 0 \cdot Q(a) + R = R$</div>
+            <p class="txt-sm">Por eso el resto es simplemente $P(a)$. ✔️</p>
           </div>
 
           <div class="box box-emerald">
-            <h4 style="color: #34d399;">Corolario: Raíz y Factor</h4>
-            <p style="font-size: 0.88rem;">
-              <b>$a$ es raíz de $P(x) \iff P(a) = 0 \iff R = 0$</b>
-            </p>
-            <p style="font-size: 0.85rem; margin-top: 6px;">
-              Si el resto es cero, el polinomio es divisible exactamente por $(x - a)$. Por lo tanto:
-            </p>
-            <p style="text-align: center; font-size: 0.95rem; color: #34d399; font-weight: bold;">
-              $P(x) = (x - a) \cdot Q(x)$
-            </p>
-            <p class="subtext">
-              Cada raíz que encontramos nos regala un factor lineal $(x - a)$ para descomponer el polinomio.
-            </p>
+            <h4>Lo más útil: ¿es un factor?</h4>
+            <p class="txt-sm">Si al reemplazar da <b>cero</b>, el resto es $0$ y la división es exacta. Entonces:</p>
+            <div class="bigf">$$P(a) = 0 \iff (x - a) \text{ es un factor de } P(x)$$</div>
+            <p class="txt-sm">Se dice que $a$ es una <b>raíz</b> de $P$.</p>
+            <div class="mathbox">
+              <b>Ejemplo:</b> ¿$(x-1)$ es factor de $x^3 - 2x^2 - 5x + 6$?<br>
+              $P(1) = 1 - 2 - 5 + 6 = 0$ ✔️ <b>¡Sí!</b>
+            </div>
           </div>
         </div>
       </section>
 
+      <section>
+        <h2><span class="section-num">20</span> Probá vos: Teorema del Resto</h2>
+        <div class="quick-check">
+          <span class="qc-tag">🧠 ¿Entendiste? · 1 minuto</span>
+          <p class="qc-q">Sin dividir, calculá el resto de dividir $P(x) = x^3 + 2x^2 - x + 4$ por $(x + 1)$.</p>
+          <p class="txt-sm">Pista: si el divisor es $x + 1$, ¿cuánto vale $a$? (¡cuidado con el signo!).</p>
+          <details class="math-solution">
+            <summary>🔍 Ver la solución</summary>
+            <div class="solution-body">
+              <p>$x + 1 = 0 \Rightarrow x = -1$, entonces $a = -1$.</p>
+              <p>$P(-1) = (-1)^3 + 2(-1)^2 - (-1) + 4 = -1 + 2 + 1 + 4 = \mathbf{6}$.</p>
+              <p><b>El resto es $6$.</b> Como no da $0$, $(x+1)$ <b>no</b> es factor de $P(x)$.</p>
+            </div>
+          </details>
+        </div>
+      </section>
+
       <!-- ==========================================
-           SLIDE 15: TEOREMA DE GAUSS (RAÍCES RACIONALES)
+           TEOREMA DE GAUSS (3 diapositivas)
            ========================================== -->
       <section>
-        <h2><span class="section-num">14</span> Teorema de Gauss (Raíces Racionales)</h2>
-        <div class="box card-definition">
-          <h4 style="color: #38bdf8;">Búsqueda de Raíces Racionales</h4>
-          <p>
-            Si un polinomio $P(x) = a_n x^n + \dots + a_0$ con <b>coeficientes enteros</b> posee alguna raíz racional de la forma $\frac{p}{q}$ (fracción irreducible), entonces obligatoriamente:
-          </p>
-          <ul style="font-size: 0.88rem; line-height: 1.6; margin-left: 20px;">
-            <li><b>$p$</b> es un <b>divisor del término independiente</b> ($a_0$).</li>
-            <li><b>$q$</b> es un <b>divisor del coeficiente principal</b> ($a_n$).</li>
-          </ul>
+        <h2><span class="section-num">21</span> Teorema de Gauss: la lista de sospechosos</h2>
+        <div class="analogia">
+          <b class="tag">💡 El problema:</b> para un polinomio de grado 3 o más no hay una fórmula simple para hallar las raíces. Podríamos probar números al azar... ¡pero hay infinitos! <b>Gauss nos da una lista corta de candidatos.</b>
         </div>
 
-        <div class="grid-2" style="margin-top: 14px;">
-          <div class="box box-indigo">
-            <h4 style="color: #818cf8;">Ejemplo de Candidatos</h4>
-            <p style="font-size: 0.85rem;">Sea $P(x) = 2x^3 - 3x^2 - 8x - 3$ ($a_3 = 2, a_0 = -3$):</p>
-            <ul style="font-size: 0.85rem; margin-left: 16px;">
-              <li>Divisores de $a_0 = -3$: $p \in \{\pm 1, \pm 3\}$</li>
-              <li>Divisores de $a_n = 2$: $q \in \{\pm 1, \pm 2\}$</li>
-              <li><b>Posibles raíces ($\pm \frac{p}{q}$):</b><br>
-                $\left\{\pm 1, \pm 3, \pm \frac{1}{2}, \pm \frac{3}{2}\right\}$
-              </li>
-            </ul>
+        <div class="box card-definition">
+          <h4>Teorema de Gauss (raíces racionales)</h4>
+          <p class="txt">Si $P(x)$ tiene <b>coeficientes enteros</b> y una fracción $\dfrac{p}{q}$ (ya simplificada) es raíz, entonces:</p>
+          <div class="grid-2" style="margin-top: 6px;">
+            <div class="mathbox c"><b>$p$</b> es divisor del <b>término independiente</b><br>(el número sin $x$)</div>
+            <div class="mathbox c"><b>$q$</b> es divisor del <b>coeficiente principal</b><br>(el número del $x$ de mayor grado)</div>
           </div>
+        </div>
 
-          <div class="box box-amber">
-            <h4 style="color: #fbbf24;">Distinción Fundamental</h4>
-            <p style="font-size: 0.85rem;">
-              ⚠️ <b>Candidatos $\neq$ Raíces:</b> La lista anterior solo indica <i>dónde buscar</i>. Para saber cuáles son raíces verdaderas, debemos evaluar $P(\frac{p}{q})$ usando el Teorema del Resto hasta encontrar que dé cero.
-            </p>
-            <p class="subtext" style="margin-top: 8px;">
-              En el ejemplo: evaluamos $P(-1) = 2(-1) - 3(1) + 8 - 3 = 0$ ✔️ ¡$x = -1$ es raíz real confirmada!
-            </p>
+        <div class="box box-amber">
+          <p class="txt"><b>Receta para armar la lista:</b> (1) divisores del término independiente, (2) divisores del coeficiente principal, (3) armá todas las fracciones $\pm \dfrac{p}{q}$.</p>
+          <p class="txt-sm">⚠️ Es una lista de <b>candidatos</b>, no de raíces seguras. Hay que probar cada uno (con el Teorema del Resto).</p>
+        </div>
+      </section>
+
+      <section>
+        <h2><span class="section-num">22</span> Gauss en acción: ejemplo completo</h2>
+        <div class="box box-cyan">
+          <p class="txt"><b>Factorizar:</b> $P(x) = 2x^3 - 3x^2 - 8x - 3$</p>
+        </div>
+
+        <div class="step-list compact">
+          <div class="step-item"><span class="step-num">1</span><div class="step-content"><b>Candidatos.</b> Término independiente $-3$ → $p \in \{\pm1, \pm3\}$. Coeficiente principal $2$ → $q \in \{\pm1, \pm2\}$. <br>Candidatos: $\left\{\pm1,\ \pm3,\ \pm\tfrac12,\ \pm\tfrac32\right\}$.</div></div>
+          <div class="step-item"><span class="step-num">2</span><div class="step-content"><b>Probar</b> (Teorema del Resto), arrancando por los más fáciles: $P(1) = 2 - 3 - 8 - 3 = -12 \neq 0$ ❌. &nbsp; $P(-1) = -2 - 3 + 8 - 3 = 0$ ✔️ <b>¡$x = -1$ es raíz!</b></div></div>
+          <div class="step-item">
+            <span class="step-num">3</span>
+            <div class="step-content"><b>Dividir por Ruffini</b> con $c = -1$ (coeficientes $2, -3, -8, -3$):
+              <table class="rf-table" style="font-size:1rem; margin-top:6px;">
+                <tr><td class="rf-c"></td><td>2</td><td>−3</td><td>−8</td><td class="rf-last">−3</td></tr>
+                <tr class="rf-mid"><td class="rf-c">−1</td><td style="color:#64748b">↓</td><td class="rf-mul">−2</td><td class="rf-mul">5</td><td class="rf-last rf-mul">3</td></tr>
+                <tr><td class="rf-c"></td><td class="rf-res">2</td><td class="rf-res">−5</td><td class="rf-res">−3</td><td class="rf-last rf-rem">0</td></tr>
+              </table>
+              Resto $0$ ✔️ → $P(x) = (x + 1)(2x^2 - 5x - 3)$.
+            </div>
           </div>
+          <div class="step-item"><span class="step-num">4</span><div class="step-content"><b>Resolver lo que queda</b> con la fórmula cuadrática: $2x^2 - 5x - 3 = 0 \Rightarrow x = \dfrac{5 \pm 7}{4}$, o sea $x = 3$ y $x = -\tfrac12$.</div></div>
+        </div>
+
+        <div class="box box-emerald">
+          <div class="bigf">$$P(x) = 2(x + 1)(x - 3)\left(x + \tfrac12\right) = (x+1)(x-3)(2x+1)$$</div>
+          <p class="txt-sm">Raíces: $x = -1$, $x = 3$ y $x = -\tfrac12$.</p>
+        </div>
+      </section>
+
+      <section>
+        <h2><span class="section-num">23</span> Probá vos: Teorema de Gauss</h2>
+        <div class="quick-check">
+          <span class="qc-tag">🧠 ¿Entendiste? · 2 minutos</span>
+          <p class="qc-q">Para $P(x) = x^3 + 2x^2 - 5x - 6$: (a) escribí la lista de candidatos de Gauss; (b) probá $x = 1$ y $x = -1$. ¿Alguno es raíz?</p>
+          <p class="txt-sm">Pista: el término independiente es $-6$ y el coeficiente principal es $1$ (sus divisores son solo $\pm1$).</p>
+          <details class="math-solution">
+            <summary>🔍 Ver la solución</summary>
+            <div class="solution-body">
+              <p><b>(a)</b> $p \in \{\pm1, \pm2, \pm3, \pm6\}$ y $q = \pm1$, por lo tanto los candidatos son $\{\pm1, \pm2, \pm3, \pm6\}$.</p>
+              <p><b>(b)</b> $P(1) = 1 + 2 - 5 - 6 = -8 \neq 0$ ❌ (no es raíz).<br>
+              $P(-1) = -1 + 2 + 5 - 6 = 0$ ✔️ <b>$x = -1$ sí es raíz</b>, entonces $(x + 1)$ es un factor.</p>
+              <p>Si seguís con Ruffini ($c = -1$) llegás a $P(x) = (x+1)(x-2)(x+3)$.</p>
+            </div>
+          </details>
         </div>
       </section>
 
@@ -653,7 +845,7 @@
            SLIDE 16: ESTRATEGIA INTEGRADORA DE FACTORIZACIÓN
            ========================================== -->
       <section>
-        <h2><span class="section-num">15</span> Estrategia Integradora: Factorización Total</h2>
+        <h2><span class="section-num">24</span> Estrategia Integradora: Factorización Total</h2>
         <div class="box card-example">
           <p>Factorizar completamente el polinomio: $\mathbf{P(x) = 2x^3 - 6x^2 - 2x + 6}$</p>
         </div>
@@ -688,7 +880,7 @@
             <div class="step-content">
               <b>Expresión Totalmente Factorizada:</b>
               <div style="margin-top: 4px;">
-                <span class="math-key" style="font-size: 1.15rem;">$$\mathbf{P(x) = 2(x - 3)(x - 1)(x + 1)}$$</span>
+                <div class="bigf">$$\mathbf{P(x) = 2(x - 3)(x - 1)(x + 1)}$$</div>
               </div>
               <small style="color: #34d399;">Raíces reales de $P(x)$: $x_1 = 3, \quad x_2 = 1, \quad x_3 = -1$.</small>
             </div>
@@ -700,7 +892,7 @@
            SLIDE 17: RAÍCES, MULTIPLICIDAD Y GRÁFICO
            ========================================== -->
       <section>
-        <h2><span class="section-num">16</span> Multiplicidad y Comportamiento Gráfico</h2>
+        <h2><span class="section-num">25</span> Multiplicidad y Comportamiento Gráfico</h2>
         <div class="grid-2-1">
           <div>
             <div class="box box-indigo">
@@ -749,7 +941,7 @@
            SLIDE 18: ERRORES FRECUENTES
            ========================================== -->
       <section>
-        <h2><span class="section-num">17</span> Errores Frecuentes en Factoreo</h2>
+        <h2><span class="section-num">26</span> Errores Frecuentes en Factoreo</h2>
         <div class="comparison-box">
           <div class="wrong-card">
             <div class="wrong-title">❌ Error 1: Olvidar ceros en Ruffini</div>
@@ -785,7 +977,7 @@
            SLIDE 19: EJERCITACIÓN GUIADA EN CLASE
            ========================================== -->
       <section>
-        <h2><span class="section-num">18</span> Ejercitación Guiada en Clase</h2>
+        <h2><span class="section-num">27</span> Ejercitación Guiada en Clase</h2>
 
         <div class="box box-indigo">
           <h4 style="color: #818cf8;">Desafío Colectivo: Factorización Completa</h4>
@@ -837,7 +1029,7 @@
            SLIDE 20: PRÁCTICA AUTÓNOMA GRADUADA
            ========================================== -->
       <section>
-        <h2><span class="section-num">19</span> Práctica Autónoma Graduada</h2>
+        <h2><span class="section-num">28</span> Práctica Autónoma Graduada</h2>
         <p class="subtext">Resolvé estos ejercicios en tu carpeta antes de consultar la solución verificada:</p>
 
         <div class="grid-3">
@@ -899,7 +1091,7 @@
            SLIDE 21: SÍNTESIS FINAL Y CHECKLIST
            ========================================== -->
       <section>
-        <h2><span class="section-num">20</span> Síntesis Final y Árbol de Decisión</h2>
+        <h2><span class="section-num">29</span> Síntesis Final y Árbol de Decisión</h2>
         <div class="grid-2">
           <div class="box box-cyan">
             <h4 style="color: #38bdf8;">Árbol de Decisión de Factoreo</h4>
